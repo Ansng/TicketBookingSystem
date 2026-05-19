@@ -22,10 +22,10 @@ public class AsyncConfig {
 
         mailSender.setPort(587);
 
-        mailSender.setUsername("anmolkumar2498@gmail.com");
+        mailSender.setUsername();
 
 
-        mailSender.setPassword("xheusmpmdkltukyg");
+        mailSender.setPassword();
 
         Properties props = mailSender.getJavaMailProperties();
 
